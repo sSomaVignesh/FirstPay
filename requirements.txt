@@ -1,0 +1,7 @@
+streamlit
+openai
+groq
+pandas
+plotly
+scikit-learn
+python-dotenv

@@ -1,0 +1,10 @@
+{
+  "Mumbai": { "avg_rent_1bhk": 25000, "transport": 3000, "groceries": 4000, "tier": 1 },
+  "Delhi": { "avg_rent_1bhk": 18000, "transport": 2500, "groceries": 3500, "tier": 1 },
+  "Bengaluru": { "avg_rent_1bhk": 20000, "transport": 2500, "groceries": 3500, "tier": 1 },
+  "Chennai": { "avg_rent_1bhk": 14000, "transport": 2000, "groceries": 3000, "tier": 2 },
+  "Hyderabad": { "avg_rent_1bhk": 15000, "transport": 2000, "groceries": 3000, "tier": 2 },
+  "Pune": { "avg_rent_1bhk": 16000, "transport": 2000, "groceries": 3000, "tier": 2 },
+  "Kolkata": { "avg_rent_1bhk": 12000, "transport": 1500, "groceries": 2500, "tier": 2 },
+  "Ahmedabad": { "avg_rent_1bhk": 11000, "transport": 1500, "groceries": 2500, "tier": 2 }
+}
