@@ -5,7 +5,7 @@
 > Every single one of them has no idea what to do with their first salary.  
 > FirstPay fixes that.
 
-🔗 **[Live Demo](your-streamlit-url-here)**
+🔗 **[Live Demo](https://firstpay-2idejc9z3t7vveh2wxnyea.streamlit.app/)**
 
 ---
 
